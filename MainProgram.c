@@ -10,13 +10,6 @@ int fvalues[MAX_COLS];
 char text[MAX_COLS][32];
 int cf = 0;
 
-void tempo(){
-    printf("%-*s", Spacing, ""); // temporary code (undeclared for now)
-    for(int i = 0; i < 2; i++){
-        printf("%-*c", W, 'A' + i);
-    }
-}
-
 void columns(){
     printf("%-*s", Spacing, ""); // prints the number of columns for the data
     for(int i = 0; i < maximum; i++){
