@@ -1,4 +1,4 @@
-# Measures-of-Central-Tendency-Calculator-for-Grouped-Data-Management
+# Measures-of-Central-Tendency-Calculator-for-Grouped-Data-Management in C Language
 12/1/26 PIT Finals
 
 Based on the measures of central tendencies (mean, median, and mode), 
