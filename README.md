@@ -3,4 +3,4 @@
 
 Based on the measures of central tendencies (mean, median, and mode), 
 this program lets you creates a spreadsheet, calculate the central tendencies, and asks if you would like your data saved in a file.
-(This is a 1st year IT student's Finals Project.)
+(This is a 1st year IT student's Finals Group Project.)
