@@ -175,7 +175,7 @@ void filesave(FILE *fp){
     }
     fprintf(fp, "\n");
 
-    int cum;
+    int cum = 0;
 
     fprintf(fp, "%-*s", Spacing, "<cf"); // file saves <cf
     for(int c = 0; c < maximum; c++){
@@ -219,10 +219,10 @@ void filesave(FILE *fp){
     // ---- Median ----
     double half = N / 2.0;
     int cfBefore = 0, m = 0;
-    cum = 0;
+    int lkk = 0;
     for(int k = 0; k < maximum; k++){
-        if(cum + fvalues[idx[k]] >= half){ m = k; cfBefore = cum; break; }
-        cum += fvalues[idx[k]];
+        if(lkk + fvalues[idx[k]] >= half){ m = k; cfBefore = lkk; break; }
+        lkk += fvalues[idx[k]];
     }
     int mc = idx[m];
     double median = (low[mc] - 0.5) + ((half - cfBefore) / fvalues[mc]) * (high[mc] - low[mc] + 1);
